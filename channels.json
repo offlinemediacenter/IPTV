@@ -508,7 +508,7 @@
     "id": "FashionTVSecrets.fr",
     "group": "Fashion",
     "logo": "IPTV_FashionTVSecrets.png",
-    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/85696e48645343c3aa60428303bdbd8f/media/manifest.m3u8/0.m3u8",
+    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/440ccb89f7a649a8b988f8a563e396c8/media/manifest.m3u8/0.m3u8",
     "iptvOrg": "FashionTVSecrets.fr"
   },
   {
@@ -770,7 +770,7 @@
     "id": "PowerDance.tr",
     "group": "Music",
     "logo": "IPTV_PowerDance.png",
-    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1262069972",
+    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1266571202",
     "iptvOrg": "PowerDance.tr"
   },
   {
@@ -1703,7 +1703,7 @@
     "group": "US Series",
     "logo": "IPTV_BaywatchusUS.png",
     "logoSrc": "https://i.imgur.com/c2esKHg.png",
-    "url": "https://amg00145-fremantlemedian-baywatch-samsungau-gtsd6.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungau/playlist.m3u8",
+    "url": "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8",
     "iptvOrg": "Baywatch.us",
     "bulk": "1"
   },
@@ -2423,7 +2423,7 @@
     "group": "US Music",
     "logo": "IPTV_ConcertChannelusSD.png",
     "logoSrc": "https://i.imgur.com/u2irADf.png",
-    "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8",
+    "url": "http://45.167.1.138:8000/play/a04i",
     "iptvOrg": "ConcertChannel.us",
     "bulk": "1"
   },
@@ -2453,7 +2453,7 @@
     "group": "US Series",
     "logo": "IPTV_CopsusSD.png",
     "logoSrc": "https://i.imgur.com/J3XO6V2.png",
-    "url": "https://langleyproductions-cops-2-eu.rakuten.wurl.tv/playlist.m3u8",
+    "url": "https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8",
     "iptvOrg": "Cops.us",
     "bulk": "1"
   },
@@ -2583,7 +2583,7 @@
     "group": "US Series",
     "logo": "IPTV_DegrassiusUS.png",
     "logoSrc": "https://i.imgur.com/vhSzfDC.png",
-    "url": "https://d3537vnymvfque.cloudfront.net/playlist.m3u8",
+    "url": "https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8",
     "iptvOrg": "Degrassi.us",
     "bulk": "1"
   },
@@ -3353,7 +3353,7 @@
     "group": "US Series",
     "logo": "IPTV_IronChefusUS.png",
     "logoSrc": "https://i.imgur.com/rk7fMNe.png",
-    "url": "https://jmp2.uk/plu-6582f8dadfed030008e5a93d.m3u8",
+    "url": "https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8",
     "iptvOrg": "IronChef.us",
     "bulk": "1"
   },
