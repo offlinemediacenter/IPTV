@@ -508,7 +508,7 @@
     "id": "FashionTVSecrets.fr",
     "group": "Fashion",
     "logo": "IPTV_FashionTVSecrets.png",
-    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/1463f7ddbfd34ed0a8ce4d13bfc5ab4b/media/manifest.m3u8/0.m3u8",
+    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/9de6ef5dcc2a4b1d96534c2030c0e361/media/manifest.m3u8/0.m3u8",
     "iptvOrg": "FashionTVSecrets.fr"
   },
   {
@@ -770,7 +770,7 @@
     "id": "PowerDance.tr",
     "group": "Music",
     "logo": "IPTV_PowerDance.png",
-    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1275658292",
+    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1280116464",
     "iptvOrg": "PowerDance.tr"
   },
   {
@@ -839,7 +839,7 @@
     "group": "Music",
     "logo": "IPTV_KpopTVPlaybrSD.png",
     "logoSrc": "https://i.imgur.com/Tf0vweF.png",
-    "url": "https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8",
+    "url": "https://live.kpoptv.top/cdn/index.m3u8",
     "iptvOrg": "KpopTVPlay.br",
     "bulk": "1"
   },
@@ -2613,7 +2613,7 @@
     "group": "US Entertainment",
     "logo": "IPTV_DiscoveryChannelusEast.png",
     "logoSrc": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-    "url": "http://212.5.144.156:8080/discovery/index.m3u8",
+    "url": "http://23.237.104.27:8080/USA_DISCOVERY/tracks-v1a1/mono.m3u8",
     "iptvOrg": "DiscoveryChannel.us",
     "bulk": "1"
   },
