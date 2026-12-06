@@ -508,7 +508,7 @@
     "id": "FashionTVSecrets.fr",
     "group": "Fashion",
     "logo": "IPTV_FashionTVSecrets.png",
-    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/9de6ef5dcc2a4b1d96534c2030c0e361/media/manifest.m3u8/0.m3u8",
+    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/e6c1af31799040e4937513ddee69acc0/media/manifest.m3u8/0.m3u8",
     "iptvOrg": "FashionTVSecrets.fr"
   },
   {
@@ -770,7 +770,7 @@
     "id": "PowerDance.tr",
     "group": "Music",
     "logo": "IPTV_PowerDance.png",
-    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1280116464",
+    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1284353113",
     "iptvOrg": "PowerDance.tr"
   },
   {
@@ -7190,7 +7190,7 @@
     "group": "US Sports",
     "logo": "IPTV_F1ChannelieUS.png",
     "logoSrc": "https://i.imgur.com/cjXzWsI.png",
-    "url": "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8",
+    "url": "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts",
     "iptvOrg": "F1Channel.ie",
     "bulk": "1"
   },
