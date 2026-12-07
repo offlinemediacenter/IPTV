@@ -508,7 +508,7 @@
     "id": "FashionTVSecrets.fr",
     "group": "Fashion",
     "logo": "IPTV_FashionTVSecrets.png",
-    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/e6c1af31799040e4937513ddee69acc0/media/manifest.m3u8/0.m3u8",
+    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/7ac8f4563aee4882b44fe184270d361d/media/manifest.m3u8/0.m3u8",
     "iptvOrg": "FashionTVSecrets.fr"
   },
   {
@@ -706,7 +706,7 @@
     "id": "RJTV",
     "group": "Music",
     "logo": "RJTV.jpg",
-    "url": "https://rjtvhls.wns.live/hls/stream.m3u8",
+    "url": "https://rjtvhls.wns.live/hls/stream_fhd.m3u8",
     "iptvOrg": "RJTV.us"
   },
   {
@@ -770,7 +770,7 @@
     "id": "PowerDance.tr",
     "group": "Music",
     "logo": "IPTV_PowerDance.png",
-    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1284353113",
+    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1288506471",
     "iptvOrg": "PowerDance.tr"
   },
   {
@@ -7630,7 +7630,7 @@
     "group": "US News",
     "logo": "IPTV_Newsmax2usKPVMLD.png",
     "logoSrc": "https://i.imgur.com/iE1izWq.png",
-    "url": "https://2-fss-2.streamhoster.com/pl_120/206858-4404556-1/playlist.m3u8",
+    "url": "https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist1080P.m3u8",
     "iptvOrg": "Newsmax2.us",
     "bulk": "1"
   },
