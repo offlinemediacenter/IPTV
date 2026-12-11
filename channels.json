@@ -508,7 +508,7 @@
     "id": "FashionTVSecrets.fr",
     "group": "Fashion",
     "logo": "IPTV_FashionTVSecrets.png",
-    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/ceb6a7ea9dde42208ef6879cfc5e27fa/media/manifest.m3u8/0.m3u8",
+    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/d09b1860ff3946fa807771a76867a1d8/media/manifest.m3u8/0.m3u8",
     "iptvOrg": "FashionTVSecrets.fr"
   },
   {
@@ -690,7 +690,7 @@
     "id": "PMC Music",
     "group": "Music",
     "logo": "PMC.jpg",
-    "url": "https://pmchls.wns.live/hls/stream.m3u8",
+    "url": "https://pmchls.wns.live/hls/stream_fhd.m3u8",
     "iptvOrg": "PMC.ae"
   },
   {
@@ -770,7 +770,7 @@
     "id": "PowerDance.tr",
     "group": "Music",
     "logo": "IPTV_PowerDance.png",
-    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1302732208",
+    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1307173951",
     "iptvOrg": "PowerDance.tr"
   },
   {
@@ -3533,7 +3533,7 @@
     "group": "US Movies",
     "logo": "IPTV_LifetimeMoviesusEast.png",
     "logoSrc": "https://i.imgur.com/BWmqYTO.png",
-    "url": "http://23.237.104.106:8080/USA_LMN/index.m3u8",
+    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0",
     "iptvOrg": "LifetimeMovies.us",
     "bulk": "1"
   },
