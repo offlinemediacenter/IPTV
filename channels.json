@@ -508,7 +508,7 @@
     "id": "FashionTVSecrets.fr",
     "group": "Fashion",
     "logo": "IPTV_FashionTVSecrets.png",
-    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/eacffee2fb664e63be2e675e79665b43/media/manifest.m3u8/0.m3u8",
+    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/b13fd78ecdac464db445bac52bfc5a08/media/manifest.m3u8/0.m3u8",
     "iptvOrg": "FashionTVSecrets.fr"
   },
   {
@@ -738,7 +738,7 @@
     "id": "DeejayTV.it",
     "group": "Music",
     "logo": "IPTV_DeejayTV.png",
-    "url": "https://streamcdni1-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/chunklist_b3348478.m3u8",
+    "url": "https://streamcdni1-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/chunklist_b3469219.m3u8",
     "iptvOrg": "DeejayTV.it"
   },
   {
@@ -770,7 +770,7 @@
     "id": "PowerDance.tr",
     "group": "Music",
     "logo": "IPTV_PowerDance.png",
-    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1324071057",
+    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1327773920",
     "iptvOrg": "PowerDance.tr"
   },
   {
@@ -962,6 +962,82 @@
     "logo": "IPTV_VevoLatinoSpain.png",
     "logoSrc": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2100002LV_20260707T051048SQUARE.png",
     "url": "https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist1920x1080p.m3u8"
+  },
+  {
+    "name": "Vevo Pop (UK)",
+    "id": "Vevo Pop (UK)",
+    "group": "Vevo",
+    "logo": "IPTV_VevoPopUK.png",
+    "logoSrc": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2100001IU_20241022T051146SQUARE.png",
+    "url": "https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist1920x1080p.m3u8"
+  },
+  {
+    "name": "Vevo Pop (Germany)",
+    "id": "Vevo Pop (Germany)",
+    "group": "Vevo",
+    "logo": "IPTV_VevoPopGermany.png",
+    "logoSrc": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2100001IU_20241022T051146SQUARE.png",
+    "url": "https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist1920x1080p.m3u8"
+  },
+  {
+    "name": "Vevo Pop (Italy)",
+    "id": "Vevo Pop (Italy)",
+    "group": "Vevo",
+    "logo": "IPTV_VevoPopItaly.png",
+    "logoSrc": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2100001IU_20241022T051146SQUARE.png",
+    "url": "https://amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv/playlist1920x1080p.m3u8"
+  },
+  {
+    "name": "Vevo Pop (France)",
+    "id": "Vevo Pop (France)",
+    "group": "Vevo",
+    "logo": "IPTV_VevoPopFrance.png",
+    "logoSrc": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2100001IU_20241022T051146SQUARE.png",
+    "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8"
+  },
+  {
+    "name": "Vevo '70s & '80s (UK)",
+    "id": "Vevo '70s & '80s (UK)",
+    "group": "Vevo",
+    "logo": "IPTV_Vevo70s80sUK.png",
+    "url": "https://d38e11bvtr8xdq.cloudfront.net/Vevo70sand80s_GB1080.m3u8"
+  },
+  {
+    "name": "Vevo '90s & '00s (UK)",
+    "id": "Vevo '90s & '00s (UK)",
+    "group": "Vevo",
+    "logo": "IPTV_Vevo90s00sUK.png",
+    "url": "https://d1cj21il6keqa2.cloudfront.net/playlist1920x1080p.m3u8"
+  },
+  {
+    "name": "Vevo '90s & '00s (Italy)",
+    "id": "Vevo '90s & '00s (Italy)",
+    "group": "Vevo",
+    "logo": "IPTV_Vevo90s00sItaly.png",
+    "url": "https://amg00056-amg00056c12-rakuten-it-3240.playouts.now.amagi.tv/playlist1920x1080p.m3u8"
+  },
+  {
+    "name": "Vevo Hip-Hop & R&B (UK)",
+    "id": "Vevo Hip-Hop & R&B (UK)",
+    "group": "Vevo",
+    "logo": "IPTV_VevoHipHopRBUK.png",
+    "logoSrc": "https://i.imgur.com/Lbc9cYw.png",
+    "url": "https://amg00056-amg00056c26-rakuten-uk-3236.playouts.now.amagi.tv/playlist1080p.m3u8"
+  },
+  {
+    "name": "Vevo Hip-Hop & R&B (France)",
+    "id": "Vevo Hip-Hop & R&B (France)",
+    "group": "Vevo",
+    "logo": "IPTV_VevoHipHopRBFrance.png",
+    "logoSrc": "https://i.imgur.com/Lbc9cYw.png",
+    "url": "https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8"
+  },
+  {
+    "name": "Vevo Schlager Pop",
+    "id": "Vevo Schlager Pop",
+    "group": "Vevo",
+    "logo": "IPTV_VevoSchlagerPop.png",
+    "url": "https://amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist1920x1080p.m3u8"
   },
   {
     "name": "Pooya TV",

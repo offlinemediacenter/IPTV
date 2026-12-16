@@ -142,6 +142,11 @@ function Select-BestQuality([string]$Url, [string]$Name) {
     $r = Get-TextAndUri $Url
     if (-not $r -or $r.Text -notmatch '#EXT-X-STREAM-INF') { return $Url }
     $text = $r.Text; $base = $r.Uri
+    # Variant links carrying a per-session id (long hex string in the path) would expire: keep the master.
+    if ($text -match '(?m)^[^#\r\n]*[0-9a-fA-F]{64,}') {
+        Write-Host "  QUALITY  variant links are per-session - keeping master playlist"
+        return $Url
+    }
     $lines = $text -split "`r?`n"
     # Rank by resolution first (some servers declare bogus bandwidths), then bandwidth.
     $variants = @()
