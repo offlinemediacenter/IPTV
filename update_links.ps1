@@ -33,8 +33,6 @@ $LogoBase  = 'https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/hea
 $LogoDir   = Join-Path $Root 'Logos'
 $StreamDir  = Join-Path $Root 'Streams'
 $StreamBase = 'https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Streams/'
-# TV guide (XMLTV) for channels with an "epg" id in channels.json; players read it from the M3U header.
-$EpgUrl     = 'https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz'
 Add-Type -AssemblyName System.Drawing
 $UA        = 'VLC/3.0.20 LibVLC/3.0.20'
 $Utf8NoBom = New-Object Text.UTF8Encoding $false
@@ -397,7 +395,7 @@ function Get-RadioCandidates([string]$Pattern) {
 }
 
 function ConvertTo-MasterJson($Channels) {
-    $keys = 'name', 'id', 'group', 'logo', 'logoSrc', 'logoUrl', 'url', 'epg', 'iptvOrg', 'radio', 'persiana', 'bulk'
+    $keys = 'name', 'id', 'group', 'logo', 'logoSrc', 'logoUrl', 'url', 'iptvOrg', 'radio', 'persiana', 'bulk'
     $esc  = { param($s) ([string]$s).Replace('\', '\\').Replace('"', '\"') }
     $blocks = foreach ($c in $Channels) {
         $fields = foreach ($k in $keys) {
@@ -549,13 +547,11 @@ if ($usedLogos.Count -gt 0) {
 }
 
 # ---------------------------------------------------------------- write
-$m3u = @('#EXTM3U url-tvg="{0}" x-tvg-url="{0}"' -f $EpgUrl)
+$m3u = @('#EXTM3U')
 foreach ($ch in $working) {
     $logo = if ($ch.PSObject.Properties['logo'] -and $ch.logo) { $LogoBase + $ch.logo } elseif ($ch.PSObject.Properties['logoUrl'] -and $ch.logoUrl) { $ch.logoUrl } else { '' }
-    # tvg-ID links the channel to the guide: the guide's id if it has one, else our own id.
-    $tvgId = if ($ch.PSObject.Properties['epg'] -and $ch.epg) { $ch.epg } else { $ch.id }
     $m3u += '#EXTINF:-1 tvg-ID="{0}" tvg-name="{1}" tvg-logo="{2}" group-title="{3}",{4}' -f `
-            $tvgId, $ch.name, $logo, $ch.group, $ch.name
+            $ch.id, $ch.name, $logo, $ch.group, $ch.name
     $m3u += if ($playUrl.ContainsKey($ch.name)) { $StreamBase + $playUrl[$ch.name] } else { $ch.url }
 }
 
