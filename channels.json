@@ -508,7 +508,7 @@
     "id": "FashionTVSecrets.fr",
     "group": "Fashion",
     "logo": "IPTV_FashionTVSecrets.png",
-    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/1f9d4fe900574692829fcd7a4e607e68/media/manifest.m3u8/0.m3u8",
+    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/2406330df21142a0a4ca056877bb048c/media/manifest.m3u8/0.m3u8",
     "iptvOrg": "FashionTVSecrets.fr"
   },
   {
@@ -770,7 +770,7 @@
     "id": "PowerDance.tr",
     "group": "Music",
     "logo": "IPTV_PowerDance.png",
-    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1341419453",
+    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1345680115",
     "iptvOrg": "PowerDance.tr"
   },
   {
@@ -3579,7 +3579,7 @@
     "group": "US Comedy",
     "logo": "IPTV_LaffusSD.png",
     "logoSrc": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/LAFF_logo.png/960px-LAFF_logo.png",
-    "url": "http://tvsen7.aynascope.net/laff/index.m3u8",
+    "url": "https://tvsen3.aynaott.com/UC6a8nsf/tracks-v1a1/mono.ts.m3u8",
     "iptvOrg": "Laff.us",
     "bulk": "1"
   },
@@ -7246,7 +7246,7 @@
     "group": "US Sports",
     "logo": "IPTV_ESPNDeportesusHD.png",
     "logoSrc": "https://imgx.fubo.tv/station_logos/espn-hd-deportes_c.png",
-    "url": "http://168.228.44.241:9998/play/a0dz/index.m3u8",
+    "url": "http://168.228.194.242:48002/play/a0of/73553748.m3u8",
     "iptvOrg": "ESPNDeportes.us",
     "bulk": "1"
   },
