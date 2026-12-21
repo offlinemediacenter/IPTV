@@ -508,7 +508,7 @@
     "id": "FashionTVSecrets.fr",
     "group": "Fashion",
     "logo": "IPTV_FashionTVSecrets.png",
-    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/2406330df21142a0a4ca056877bb048c/media/manifest.m3u8/0.m3u8",
+    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/34b4691023274ecab22f10b213a8503e/media/manifest.m3u8/0.m3u8",
     "iptvOrg": "FashionTVSecrets.fr"
   },
   {
@@ -770,7 +770,7 @@
     "id": "PowerDance.tr",
     "group": "Music",
     "logo": "IPTV_PowerDance.png",
-    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1345680115",
+    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1349761994",
     "iptvOrg": "PowerDance.tr"
   },
   {
@@ -2979,7 +2979,7 @@
     "group": "US Entertainment",
     "logo": "IPTV_FXusEast.png",
     "logoSrc": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
-    "url": "https://tvsen7.aynascope.net/fx/index.m3u8",
+    "url": "http://23.237.104.27:8080/USA_FX/tracks-v1a1/mono.m3u8",
     "iptvOrg": "FX.us",
     "bulk": "1"
   },
@@ -7226,7 +7226,7 @@
     "group": "US Sports",
     "logo": "IPTV_ESPNusSD.png",
     "logoSrc": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/tracks-v1a1/mono.m3u8",
+    "url": "http://23.237.104.27:8080/USA_ESPN1/tracks-v1a1/mono.m3u8",
     "iptvOrg": "ESPN.us",
     "bulk": "1"
   },
@@ -7236,7 +7236,7 @@
     "group": "US Sports",
     "logo": "IPTV_ESPNusHD.png",
     "logoSrc": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
-    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
+    "url": "http://23.237.104.27:8080/USA_ESPN1/tracks-v1a1/mono.m3u8",
     "iptvOrg": "ESPN.us",
     "bulk": "1"
   },
@@ -7246,7 +7246,7 @@
     "group": "US Sports",
     "logo": "IPTV_ESPNDeportesusHD.png",
     "logoSrc": "https://imgx.fubo.tv/station_logos/espn-hd-deportes_c.png",
-    "url": "http://168.228.194.242:48002/play/a0of/73553748.m3u8",
+    "url": "http://168.228.194.242:48002/play/a0of/58425133.m3u8",
     "iptvOrg": "ESPNDeportes.us",
     "bulk": "1"
   },
@@ -7346,7 +7346,7 @@
     "group": "US Sports",
     "logo": "IPTV_FoxSports2usHD.png",
     "logoSrc": "https://imgx.fubo.tv/station_logos/fs2_c.png",
-    "url": "https://tvsen7.aynascope.net/foxsports2/index.m3u8",
+    "url": "http://23.237.104.27:8080/USA_FS1/tracks-v1a1/mono.m3u8",
     "iptvOrg": "FoxSports2.us",
     "bulk": "1"
   },
@@ -7756,7 +7756,7 @@
     "group": "US Sports",
     "logo": "IPTV_NFLNetworkusSD.png",
     "logoSrc": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
-    "url": "https://tvsen6.aynaott.com/nfl/tracks-v1a1/mono.ts.m3u8",
+    "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/tracks-v1a1/mono.m3u8",
     "iptvOrg": "NFLNetwork.us",
     "bulk": "1"
   },
