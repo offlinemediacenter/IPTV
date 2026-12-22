@@ -508,7 +508,7 @@
     "id": "FashionTVSecrets.fr",
     "group": "Fashion",
     "logo": "IPTV_FashionTVSecrets.png",
-    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/34b4691023274ecab22f10b213a8503e/media/manifest.m3u8/0.m3u8",
+    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/31b4ff73b6ad43638b8a89477e52cfcb/media/manifest.m3u8/0.m3u8",
     "iptvOrg": "FashionTVSecrets.fr"
   },
   {
@@ -770,7 +770,7 @@
     "id": "PowerDance.tr",
     "group": "Music",
     "logo": "IPTV_PowerDance.png",
-    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1349761994",
+    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1354088038",
     "iptvOrg": "PowerDance.tr"
   },
   {
@@ -3609,7 +3609,7 @@
     "group": "US Movies",
     "logo": "IPTV_LifetimeMoviesusEast.png",
     "logoSrc": "https://i.imgur.com/BWmqYTO.png",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0",
+    "url": "http://23.237.104.27:8080/USA_LMN/tracks-v1a1/mono.m3u8",
     "iptvOrg": "LifetimeMovies.us",
     "bulk": "1"
   },
@@ -5097,7 +5097,7 @@
     "group": "US Classic",
     "logo": "IPTV_TCMusEast.png",
     "logoSrc": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
-    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tcm/tracks-v1a1/mono.ts.m3u8",
     "iptvOrg": "TCM.us",
     "bulk": "1"
   },
@@ -5107,7 +5107,7 @@
     "group": "US Classic",
     "logo": "IPTV_TCMusWest.png",
     "logoSrc": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
-    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tcm/tracks-v1a1/mono.ts.m3u8",
     "iptvOrg": "TCM.us",
     "bulk": "1"
   },
@@ -7246,7 +7246,7 @@
     "group": "US Sports",
     "logo": "IPTV_ESPNDeportesusHD.png",
     "logoSrc": "https://imgx.fubo.tv/station_logos/espn-hd-deportes_c.png",
-    "url": "http://168.228.194.242:48002/play/a0of/58425133.m3u8",
+    "url": "http://168.228.194.242:48002/play/a0of/86150659.m3u8",
     "iptvOrg": "ESPNDeportes.us",
     "bulk": "1"
   },
