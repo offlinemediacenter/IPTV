@@ -116,7 +116,7 @@ http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chu
 #EXTINF:-1 tvg-ID="FashionTV+" tvg-name="FashionTV+" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/FashionTVPlus.jpg" group-title="Fashion",FashionTV+
 https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_10801920_p_0.m3u8
 #EXTINF:-1 tvg-ID="FashionTVSecrets.fr" tvg-name="FashionTV Secrets" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_FashionTVSecrets.png" group-title="Fashion",FashionTV Secrets
-https://ssai.aniview.com/api/v1/hls/streams/sessions/31b4ff73b6ad43638b8a89477e52cfcb/media/manifest.m3u8/0.m3u8
+https://ssai.aniview.com/api/v1/hls/streams/sessions/72ac1a4a687f4f15aaed94a55169b245/media/manifest.m3u8/0.m3u8
 #EXTINF:-1 tvg-ID="GlobalFashionChannel.us" tvg-name="Global Fashion Channel" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_GlobalFashionChannel.png" group-title="Fashion",Global Fashion Channel
 https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/cdbe280e-0aea-4bbe-861f-fd115abcfec7_1080p.m3u8
 #EXTINF:-1 tvg-ID="FashionTVParisLOriginal.fr@SD" tvg-name="FashionTV Paris L'Original" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_FashionTVParisLOriginalfrSD.png" group-title="Fashion",FashionTV Paris L'Original
@@ -162,7 +162,7 @@ https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 #EXTINF:-1 tvg-ID="DanceTVTechnoWarehouse.ee" tvg-name="DanceTV Techno Warehouse" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_DanceTVTechnoWarehouse.png" group-title="Music",DanceTV Techno Warehouse
 https://m2b2.worldcast.tv:7443/dancetelevisionthree/stream_2.m3u8
 #EXTINF:-1 tvg-ID="PowerDance.tr" tvg-name="Power Dance" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_PowerDance.png" group-title="Music",Power Dance
-https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1354088038
+https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1358685710
 #EXTINF:-1 tvg-ID="Number1Dance.tr" tvg-name="Number 1 Dance" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_Number1Dance.png" group-title="Music",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/chunklist.m3u8
 #EXTINF:-1 tvg-ID="DanceFM.cl" tvg-name="Dance FM" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_DanceFM.png" group-title="Music",Dance FM
@@ -365,6 +365,8 @@ https://bbb-barkt-streamstak.otteravision.com/bbb/barkt/barkt.m3u8
 https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8
 #EXTINF:-1 tvg-ID="Baywatch.us@US" tvg-name="Baywatch" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_BaywatchusUS.png" group-title="US Series",Baywatch
 https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8
+#EXTINF:-1 tvg-ID="BeachTVKeyWestFloridaKeys.us@SD" tvg-name="Beach TV Key West & Florida Keys" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_BeachTVKeyWestFloridaKeysusSD.png" group-title="US Travel",Beach TV Key West & Florida Keys
+https://5ed325193d4e1.streamlock.net:444/LiveTV/KTVHD/playlist.m3u8
 #EXTINF:-1 tvg-ID="BestofDrPhil.us@SD" tvg-name="Best of Dr Phil" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_BestofDrPhilusSD.png" group-title="US Entertainment",Best of Dr Phil
 https://jmp2.uk/plu-666815f24b9fb400083f7e31.m3u8
 #EXTINF:-1 tvg-ID="BETCinema.us@SD" tvg-name="BET Cinema" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_BETCinemausSD.png" group-title="US Movies",BET Cinema
@@ -447,6 +449,8 @@ http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 #EXTINF:-1 tvg-ID="CinemaxHits.us@East" tvg-name="Cinemax Hits" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_CinemaxHitsusEast.png" group-title="US Movies",Cinemax Hits
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+#EXTINF:-1 tvg-ID="CinePride.us@SD" tvg-name="CinePride" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_CinePrideusSD.png" group-title="US Lifestyle",CinePride
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2223
 #EXTINF:-1 tvg-ID="Cinevault80s.us@SD" tvg-name="Cinevault 80s" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_Cinevault80susSD.png" group-title="US Movies",Cinevault 80s
 https://gsn-cinevault-80s-2-us.roku.wurl.tv/2000.m3u8
 #EXTINF:-1 tvg-ID="CinevaultWesterns.us@SD" tvg-name="Cinevault Westerns [Geo-blocked]" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_CinevaultWesternsusSD.png" group-title="US Classic",Cinevault Westerns [Geo-blocked]
@@ -655,6 +659,8 @@ https://d2q0mzb9bm4w5z.cloudfront.net/68fee8e1_605a_437b_b968_244c3c0d5f24/hls/p
 https://wggstv16.ddns.net:9953/hls/KMCT1.m3u8
 #EXTINF:-1 tvg-ID="KNino.us@SD" tvg-name="KNino" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_KNinousSD.png" group-title="US Entertainment",KNino
 https://ats-edge-iqui-1.live.clarovtrcdn.vtrplay.com/kninohdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+#EXTINF:-1 tvg-ID="KNOVCD411.us@HD" tvg-name="KNOV-CD 41.1" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_KNOVCD411usHD.png" group-title="US Travel",KNOV-CD 41.1
+http://media4.tripsmarter.com:1935/LiveTV/NOTVHD/playlist.m3u8
 #EXTINF:-1 tvg-ID="Laff.us@SD" tvg-name="Laff" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_LaffusSD.png" group-title="US Comedy",Laff
 https://tvsen3.aynaott.com/UC6a8nsf/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-ID="LifetimeMovies.us@East" tvg-name="Lifetime Movies" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_LifetimeMoviesusEast.png" group-title="US Movies",Lifetime Movies
@@ -689,6 +695,8 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208817/tracks-v1a1/mono.ts.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-ID="MBCDramaUSA.us@SD" tvg-name="MBC Drama USA" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_MBCDramaUSAusSD.png" group-title="US Series",MBC Drama USA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
+#EXTINF:-1 tvg-ID="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_MetaleitorTVusSD.png" group-title="US Music",Metaleitor TV
+https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
 #EXTINF:-1 tvg-ID="MidnightPulp.us@SD" tvg-name="Midnight Pulp" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_MidnightPulpusSD.png" group-title="US Entertainment",Midnight Pulp
 https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-ID="MidsomerMurders.us@SD" tvg-name="Midsomer Murders" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_MidsomerMurdersusSD.png" group-title="US Series",Midsomer Murders
@@ -711,6 +719,8 @@ https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
 https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-ID="MovieSphereGold.us@WFXT" tvg-name="MovieSphere Gold WFXT" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_MovieSphereGoldusWFXT.png" group-title="US Movies",MovieSphere Gold WFXT
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8
+#EXTINF:-1 tvg-ID="MTV.us@East" tvg-name="MTV (United States)" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_MTVusEast.png" group-title="US Entertainment",MTV (United States)
+http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:-1 tvg-ID="MTVBiggestPop.us@US" tvg-name="MTV Biggest Pop" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_MTVBiggestPopusUS.png" group-title="US Music",MTV Biggest Pop
 https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
 #EXTINF:-1 tvg-ID="MTVenEspanol.us@SD" tvg-name="MTV en Espanol" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_MTVenEspanolusSD.png" group-title="US Entertainment",MTV en Espanol
@@ -979,8 +989,6 @@ https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-tvscomedy/index.m3u8
 #EXTINF:-1 tvg-ID="TVSDriveInMovie.us@SD" tvg-name="TVS Drive In Movie" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_TVSDriveInMovieusSD.png" group-title="US Movies",TVS Drive In Movie
 https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
-#EXTINF:-1 tvg-ID="TVSFilmNoirNetwork.us@SD" tvg-name="TVS Film Noir Network" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_TVSFilmNoirNetworkusSD.png" group-title="US Movies",TVS Film Noir Network
-https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 #EXTINF:-1 tvg-ID="TVSFlashbackNetwork.us@SD" tvg-name="TVS Flashback Network" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_TVSFlashbackNetworkusSD.png" group-title="US Entertainment",TVS Flashback Network
 https://rpn.bozztv.com/gusa/gusa-TVSFlashback/index.m3u8
 #EXTINF:-1 tvg-ID="TVSHollywoodHistory.us@SD" tvg-name="TVS Hollywood History" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_TVSHollywoodHistoryusSD.png" group-title="US Classic",TVS Hollywood History
@@ -1252,13 +1260,15 @@ http://23.237.104.27:8080/USA_ESPN1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-ID="ESPN.us@HD" tvg-name="ESPN (United States) HD" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_ESPNusHD.png" group-title="US Sports",ESPN (United States) HD
 http://23.237.104.27:8080/USA_ESPN1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-ID="ESPNDeportes.us@HD" tvg-name="ESPN Deportes HD" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_ESPNDeportesusHD.png" group-title="US Sports",ESPN Deportes HD
-http://168.228.194.242:48002/play/a0of/86150659.m3u8
+http://168.228.194.242:48002/play/a0of/47272158.m3u8
 #EXTINF:-1 tvg-ID="ESPNU.us@HD" tvg-name="ESPNU HD" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_ESPNUusHD.png" group-title="US Sports",ESPNU HD
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1 tvg-ID="FIFAPlus.uk@UnitedStates" tvg-name="FIFA+ United States" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_FIFAPlusukUnitedStates.png" group-title="US Sports",FIFA+ United States
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-ID="FITE247.us@SD" tvg-name="FITE 24/7" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_FITE247usSD.png" group-title="US Sports",FITE 24/7
 https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
+#EXTINF:-1 tvg-ID="FoxNewsInternational.us@SD" tvg-name="Fox News International" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_FoxNewsInternationalusSD.png" group-title="US News",Fox News International
+http://138.59.177.78:9999/play/a0fx/90019389.m3u8
 #EXTINF:-1 tvg-ID="FoxNewsRadio.us@SD" tvg-name="Fox News Radio" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_FoxNewsRadiousSD.png" group-title="US News",Fox News Radio
 https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
 #EXTINF:-1 tvg-ID="FoxSports1.us@HD" tvg-name="Fox Sports 1" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_FoxSports1usHD.png" group-title="US Sports",Fox Sports 1
@@ -1353,8 +1363,6 @@ https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
 https://amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv/ts-eu-w1-n2/playlist/amg01444-tennischannelth-tennischannelnl-samsungnl/cb573e1f786c6c8a84c83f78d2f24082f3601ef24833ca3571a8548709984d3ff9cfeec0f34bf16a5c8d0bd8650a64500f33cc048b7f0694c37ba90735611f76999eaf78df9d1b5ab5de0a292be22e7cefcf3437e8a4fc8bb8997b72e718863b6020f808675840fcd76bd813725954c7b9551ffee89f3e79287060a7a9d168917c9b95b01f148f33ebe00e69addca01cb360fba57e91b6a519cf14d928e337a5617c06e232b3ecbb5aca06f0350e57316e98ca1ef9ac08e68acb316bdf197a373abeea24084f6a1cffa11bea5df29f33bab57eeb9c378e7032f42d994b96398e51d463dfd76283e2e891120f6bf48477682596c983c5a87b63f334abd089a71376fba447982670da4f954db89292f347ff58c34d63d2d614328aec/23/1920x1080_5288800/index.m3u8
 #EXTINF:-1 tvg-ID="TheFirstTV.us@SD" tvg-name="The First TV" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_TheFirstTVusSD.png" group-title="US News",The First TV
 https://thefirst-oando.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-ID="TODAYAllDay.us@SD" tvg-name="TODAY All Day" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_TODAYAllDayusSD.png" group-title="US News",TODAY All Day
-https://d37kx062o4ii0p.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-ID="TopStoriesbyNewsy.us@SD" tvg-name="Top Stories by Newsy" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_TopStoriesbyNewsyusSD.png" group-title="US News",Top Stories by Newsy
 https://content.uplynk.com/channel/33c48f602cfd4474b957eb4ad999caf8.m3u8
 #EXTINF:-1 tvg-ID="TVSBowlingNetwork.us@SD" tvg-name="TVS Bowling Network" tvg-logo="https://raw.githubusercontent.com/offlinemediacenter/IPTV/refs/heads/main/Logos/IPTV_TVSBowlingNetworkusSD.png" group-title="US Sports",TVS Bowling Network
