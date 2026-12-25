@@ -364,7 +364,8 @@ function Get-IptvOrgCandidates([string]$TvgId) {
         if ($script:IptvLines[$i].StartsWith('#EXTINF') -and $script:IptvLines[$i] -match $pattern) {
             for ($j = $i + 1; $j -lt $script:IptvLines.Count; $j++) {
                 $u = $script:IptvLines[$j].Trim()
-                if ($u -and -not $u.StartsWith('#')) { $out += $u; break }
+                # Pluto TV links (jmp2.uk) freeze in players and need restarting: never use them.
+                if ($u -and -not $u.StartsWith('#')) { if ($u -notmatch 'jmp2\.uk/plu-|pluto\.tv') { $out += $u }; break }
             }
         }
     }

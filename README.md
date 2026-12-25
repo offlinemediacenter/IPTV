@@ -19,7 +19,7 @@ stream currently works, so some of these may be temporarily missing from it.
 Sources: the broadcasters' own free streams, [persianagroup.tv](https://persianagroup.tv/)
 (free channels only; Persiana+ needs a subscription and is not included),
 the [iptv-org](https://github.com/iptv-org/iptv) lists (Persian, plus dance/DJ, K-pop
-and fashion channels), Vevo's free channels (US and Europe) and
+and fashion channels), Vevo's free channels (Europe) and
 [radio-browser.info](https://www.radio-browser.info/) for radio.
 
 | Group | Channels |
@@ -29,8 +29,8 @@ and fashion channels), Vevo's free channels (US and Europe) and
 | **Movies & Series** (19) | Persiana Family, Persiana Series, Persiana Cinema, Persiana Korea, Persiana Iranian, Persiana Türkiye, Persiana China, Persiana Latino, Afra Film, Cafe Film, Gold Star, Grand Cinema, iFilm 2, iFilm Persian, Maah TV, Meta Film TV, SL 1, SL 2, Tamasha |
 | **Entertainment** (14) | Persiana Comedy, Persiana Reality, Persiana Podcast, 247 Box TV, 4U TV, FX 1, MBC Persia, Namayesh TV, Nasim, OXIR TV, Shabakeh 7, Tin TV, TV ITN, Arirang TV |
 | **Music** (27) | Avang TV, Navahang TV, PMC Music, PMC Royale, RJTV, Persiana Music, Persiana Nostalgia, Persiana Folk, Persiana SetMix, Persiana Rap, AFN TV, T2 TV, Clubbing TV, Deejay TV, Deluxe Dance, Best of Dance TV, DanceTV Techno Warehouse, Power Dance, Number 1 Dance, Dance FM, Stingray Today's K-Pop, NEW K-POP, Kpop Mix, KpopTV Play, Arirang UN, Arirang Radio |
-| **Fashion** (18) | FashionTV+, FashionTV Secrets, Global Fashion Channel, FashionTV Paris L'Original, FashionTV Europe, FashionTV (Russia), FashionTV (India), FashionTV (Ukraine), FashionBox, Code Fashion TV, Fashion (Ukraine), Fashion & LifeStyle, CCTV Women's Fashion, Fashion Finds, America's Next Top Model, Britain's Next Top Model, QVC Beauty, TVSN Beauty |
-| **Vevo** (24) | Vevo Pop (US), Vevo '70s (US), Vevo '80s (US), Vevo '90s (US), Vevo 2K (US), Vevo True School Hip-Hop (US), Vevo R&B (US), Vevo Rock (US), Vevo Country (US), Vevo Íconos Latinos (US), Vevo Regional Mexicano (US), Vevo Holiday (US), Vevo Pop (Spain), Vevo Latino (Spain), Vevo Pop (UK), Vevo Pop (Germany), Vevo Pop (Italy), Vevo Pop (France), Vevo '70s & '80s (UK), Vevo '90s & '00s (UK), Vevo '90s & '00s (Italy), Vevo Hip-Hop & R&B (UK), Vevo Hip-Hop & R&B (France), Vevo Schlager Pop |
+| **Fashion** (16) | FashionTV+, FashionTV Secrets, Global Fashion Channel, FashionTV Paris L'Original, FashionTV Europe, FashionTV (Russia), FashionTV (India), FashionTV (Ukraine), FashionBox, Code Fashion TV, Fashion (Ukraine), Fashion & LifeStyle, CCTV Women's Fashion, Fashion Finds, QVC Beauty, TVSN Beauty |
+| **Vevo** (12) | Vevo Pop (Spain), Vevo Latino (Spain), Vevo Pop (UK), Vevo Pop (Germany), Vevo Pop (Italy), Vevo Pop (France), Vevo '70s & '80s (UK), Vevo '90s & '00s (UK), Vevo '90s & '00s (Italy), Vevo Hip-Hop & R&B (UK), Vevo Hip-Hop & R&B (France), Vevo Schlager Pop |
 | **Documentary** (4) | Persiana Medical, Persiana Docs, Persiana Travel, Persiana Voyage |
 | **Kids** (4) | Persiana Junior, Persiana Teen, Pooya TV, Pooya TV Plus |
 | **Sports** (2) | Persiana Fight, Varzesh TV |
@@ -39,7 +39,8 @@ and fashion channels), Vevo's free channels (US and Europe) and
 **US channels** (groups `US Music`, `US Movies`, `US Series`, `US Classic`, `US Entertainment`,
 `US Comedy`, `US Lifestyle`, `US Cooking`, `US Travel`): music, movie, series and
 entertainment channels from the iptv-org US list (except Vevo, which has its own group above),
-including Pluto TV, Tubi and Plex channels.
+including Tubi and Plex channels. Pluto TV channels are left out: they freeze in
+players and need restarting, and the `.bat` never uses a Pluto link as a replacement.
 
 **iHeart radio** (one group, `iHeart Radio`): the original iHeart music channels
 plus the top local music stations (e.g. Z100 New York) from iHeart's public station directory.
@@ -73,7 +74,7 @@ regex for finding replacements) and run the `.bat`.
 highest resolution. If the audio comes as a separate track (e.g. MBC Persia), it
 writes a small pinned playlist to `Streams/` with just the top video quality plus
 the audio, and the playlist points there. Streams whose links carry expiring
-tokens (Pluto TV) are left adaptive.
+tokens are left adaptive.
 
 **All logos are stored locally.** Every channel's logo is saved in `Logos/` (512x512 PNG) and
 the playlist links to that copy, so a logo can't break when its original website changes. The `.bat`
