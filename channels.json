@@ -508,7 +508,7 @@
     "id": "FashionTVSecrets.fr",
     "group": "Fashion",
     "logo": "IPTV_FashionTVSecrets.png",
-    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/c3ac2d0f657d42449af43e9847e1d683/media/manifest.m3u8/0.m3u8",
+    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/abb9a4c427f94245b8a210cf45049ea3/media/manifest.m3u8/0.m3u8",
     "iptvOrg": "FashionTVSecrets.fr"
   },
   {
@@ -718,7 +718,7 @@
     "id": "DeejayTV.it",
     "group": "Music",
     "logo": "IPTV_DeejayTV.png",
-    "url": "https://streamcdni1-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/chunklist_b3455672.m3u8",
+    "url": "https://streamcdni1-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/chunklist_b3078667.m3u8",
     "iptvOrg": "DeejayTV.it"
   },
   {
@@ -734,7 +734,7 @@
     "id": "BestofDanceTV.ee",
     "group": "Music",
     "logo": "IPTV_BestofDanceTV.png",
-    "url": "https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8",
+    "url": "https://m1b2.worldcast.tv/dancetelevisionone/2/stream_1.m3u8",
     "iptvOrg": "BestofDanceTV.ee"
   },
   {
@@ -750,7 +750,7 @@
     "id": "PowerDance.tr",
     "group": "Music",
     "logo": "IPTV_PowerDance.png",
-    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1367679646",
+    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1396804596",
     "iptvOrg": "PowerDance.tr"
   },
   {
@@ -5383,7 +5383,7 @@
     "group": "US Sports",
     "logo": "IPTV_ESPNDeportesusHD.png",
     "logoSrc": "https://imgx.fubo.tv/station_logos/espn-hd-deportes_c.png",
-    "url": "http://168.228.194.242:48002/play/a0of/15662637.m3u8",
+    "url": "http://168.228.194.242:48002/play/a0of/88153036.m3u8",
     "iptvOrg": "ESPNDeportes.us",
     "bulk": "1"
   },
@@ -5453,7 +5453,7 @@
     "group": "US News",
     "logo": "IPTV_FoxNewsInternationalusSD.png",
     "logoSrc": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
-    "url": "http://138.59.177.78:9999/play/a0fx/65049336.m3u8",
+    "url": "http://138.59.177.78:9999/play/a0fx/84034241.m3u8",
     "iptvOrg": "FoxNewsInternational.us",
     "bulk": "1"
   },
