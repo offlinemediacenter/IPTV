@@ -508,7 +508,7 @@
     "id": "FashionTVSecrets.fr",
     "group": "Fashion",
     "logo": "IPTV_FashionTVSecrets.png",
-    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/abb9a4c427f94245b8a210cf45049ea3/media/manifest.m3u8/0.m3u8",
+    "url": "https://ssai.aniview.com/api/v1/hls/streams/sessions/2fdbf0cda8a84ab6b850c35b2cf2507a/media/manifest.m3u8/0.m3u8",
     "iptvOrg": "FashionTVSecrets.fr"
   },
   {
@@ -750,7 +750,7 @@
     "id": "PowerDance.tr",
     "group": "Music",
     "logo": "IPTV_PowerDance.png",
-    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1396804596",
+    "url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1401564044",
     "iptvOrg": "PowerDance.tr"
   },
   {
@@ -5383,7 +5383,7 @@
     "group": "US Sports",
     "logo": "IPTV_ESPNDeportesusHD.png",
     "logoSrc": "https://imgx.fubo.tv/station_logos/espn-hd-deportes_c.png",
-    "url": "http://168.228.194.242:48002/play/a0of/88153036.m3u8",
+    "url": "http://168.228.194.242:48002/play/a0of/35397539.m3u8",
     "iptvOrg": "ESPNDeportes.us",
     "bulk": "1"
   },
@@ -5453,7 +5453,7 @@
     "group": "US News",
     "logo": "IPTV_FoxNewsInternationalusSD.png",
     "logoSrc": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
-    "url": "http://138.59.177.78:9999/play/a0fx/84034241.m3u8",
+    "url": "http://138.59.177.78:9999/play/a0fx/54795198.m3u8",
     "iptvOrg": "FoxNewsInternational.us",
     "bulk": "1"
   },
